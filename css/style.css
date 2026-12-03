@@ -383,3 +383,60 @@ h2 {
         font-size: 1rem;
     }
 }
+
+/* ===== Laptop (1024px e lart): 3 karta në rresht ===== */
+@media (min-width: 1024px) {
+    main {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .hero {
+        padding: 96px 0;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .karta {
+        flex: 1 1 30%;
+    }
+
+    .menu {
+        gap: 24px;
+    }
+
+    /* Formulari dhe butonat më të gjerë */
+    .formulari {
+        max-width: 720px;
+    }
+
+    .formulari fieldset {
+        padding: 24px;
+    }
+}
+
+/* ===== Desktop i madh (1280px e lart) ===== */
+@media (min-width: 1280px) {
+    body {
+        font-size: 1.0625rem;
+    }
+
+    .permbajtja {
+        max-width: 1200px;
+    }
+
+    .kartat {
+        gap: 28px;
+    }
+
+    .karta {
+        padding: 20px;
+    }
+
+    .tabela th,
+    .tabela td {
+        padding: 12px 16px;
+    }
+}

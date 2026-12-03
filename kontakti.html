@@ -25,7 +25,7 @@
 
     <main class="permbajtja">
         <h1>Na kontaktoni</h1>
-        <p>Rezervoni një test-drive falas. Plotësoni formularin dhe ne ju kontaktojmë brenda 24 orëve.</p>
+        <p>Rezervoni një test-drive falas dhe ne ju kontaktojmë brenda 24 orëve.</p>
 
         <section class="seksion">
             <h2>Ku na gjeni</h2>
@@ -46,7 +46,7 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>E hënë &ndash; E premte</td>
+                        <td>E hënë - E premte</td>
                         <td>08:00</td>
                         <td>18:00</td>
                     </tr>
@@ -60,11 +60,6 @@
                         <td colspan="2">Mbyllur</td>
                     </tr>
                 </tbody>
-                <tfoot>
-                    <tr>
-                        <td colspan="3">Test-drive bëhet vetëm me rezervim paraprak.</td>
-                    </tr>
-                </tfoot>
             </table>
         </section>
 
@@ -74,13 +69,13 @@
                 <legend>Të dhënat personale</legend>
 
                 <label for="emri">Emri dhe mbiemri</label>
-                <input type="text" id="emri" name="emri" placeholder="p.sh. Arben Krasniqi" required minlength="3" maxlength="50" autocomplete="name">
+                <input type="text" id="emri" name="emri" placeholder="p.sh. Arben Krasniqi" required minlength="3">
 
                 <label for="email">Email-i</label>
-                <input type="email" id="email" name="email" placeholder="p.sh. arben@shembull.com" required autocomplete="email">
+                <input type="email" id="email" name="email" placeholder="p.sh. arben@gmail.com" required>
 
                 <label for="telefoni">Telefoni</label>
-                <input type="tel" id="telefoni" name="telefoni" placeholder="p.sh. 044123456" pattern="04[3-9][0-9]{6}" title="Numri duhet të fillojë me 043-049 dhe të ketë 9 shifra" autocomplete="tel">
+                <input type="tel" id="telefoni" name="telefoni" placeholder="p.sh. 044123456" pattern="[0-9]{9}">
             </fieldset>
 
             <fieldset>
@@ -88,40 +83,36 @@
 
                 <label for="makina">Makina</label>
                 <select id="makina" name="makina" required>
-                    <option value="" selected disabled>Zgjidhni makinën</option>
-                    <option value="golf8">Volkswagen Golf 8</option>
+                    <option value="">Zgjidhni makinën</option>
+                    <option value="golf">Volkswagen Golf 8</option>
                     <option value="arona">SEAT Arona</option>
-                    <option value="yuanup">BYD Yuan Up</option>
-                    <option value="a4">Audi A4</option>
-                    <option value="cclass">Mercedes-Benz C-Class</option>
-                    <option value="clio">Renault Clio</option>
+                    <option value="byd">BYD Yuan Up</option>
+                    <option value="mercedes">Mercedes-Benz C-Class</option>
                 </select>
 
                 <label for="data">Data e preferuar</label>
-                <input type="date" id="data" name="data" min="2026-01-01" required>
+                <input type="date" id="data" name="data" required>
 
                 <p class="etiketa">Si të ju kontaktojmë?</p>
                 <div class="zgjedhjet">
-                    <input type="radio" id="kontakt-telefon" name="kontakti" value="telefon" checked>
-                    <label for="kontakt-telefon">Me telefon</label>
+                    <input type="radio" id="me-telefon" name="kontakti" value="telefon" checked>
+                    <label for="me-telefon">Me telefon</label>
 
-                    <input type="radio" id="kontakt-email" name="kontakti" value="email">
-                    <label for="kontakt-email">Me email</label>
+                    <input type="radio" id="me-email" name="kontakti" value="email">
+                    <label for="me-email">Me email</label>
                 </div>
 
-                <label for="mesazhi">Mesazhi (opsional)</label>
-                <textarea id="mesazhi" name="mesazhi" rows="4" maxlength="300" placeholder="Shkruani pyetjet tuaja (deri në 300 shkronja)"></textarea>
+                <label for="mesazhi">Mesazhi</label>
+                <textarea id="mesazhi" name="mesazhi" rows="4" maxlength="300" placeholder="Shkruani pyetjet tuaja"></textarea>
 
                 <div class="zgjedhjet">
                     <input type="checkbox" id="pajtimi" name="pajtimi" required>
-                    <label for="pajtimi">Pajtohem që Auto Sallon të më kontaktojë për këtë rezervim.</label>
+                    <label for="pajtimi">Pajtohem që të më kontaktoni.</label>
                 </div>
             </fieldset>
 
-            <div class="butonat">
-                <button type="submit" class="buton">Rezervo test-drive</button>
-                <button type="reset" class="buton buton-dyte">Pastro formularin</button>
-            </div>
+            <button type="submit" class="buton">Rezervo</button>
+            <button type="reset" class="buton buton-dyte">Pastro</button>
         </form>
     </main>
 

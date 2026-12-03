@@ -230,6 +230,47 @@ h2 {
     color: #555555;
 }
 
+/* ===== Rreth nesh ===== */
+.rreth-nesh h3 {
+    font-size: 1.25rem;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+.numrat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.numri {
+    flex: 1 1 150px;
+    background-color: #222831;
+    color: #eeeeee;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+}
+
+.numri p {
+    margin-bottom: 0;
+}
+
+.numri .vlera {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #f05454;
+}
+
+.vlerat {
+    padding-left: 20px;
+}
+
+.vlerat li {
+    margin-bottom: 6px;
+}
+
 /* ===== Financimi: hapat dhe termat ===== */
 .hapat {
     padding-left: 24px;

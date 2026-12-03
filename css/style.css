@@ -315,6 +315,22 @@ h2 {
     color: #555555;
 }
 
+/* Pyetjet e shpeshta si kuti të bardha */
+.pyetjet dt {
+    font-weight: 600;
+    background-color: #ffffff;
+    border-left: 4px solid #f05454;
+    padding: 10px 12px;
+    margin-top: 12px;
+}
+
+.pyetjet dd {
+    background-color: #ffffff;
+    border-left: 4px solid #dddddd;
+    padding: 0 12px 10px 12px;
+    color: #555555;
+}
+
 /* ===== Formularët ===== */
 .formulari {
     max-width: 640px;

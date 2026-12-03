@@ -52,72 +52,61 @@ console.log(`Mesatarja: ${mesatarja.toFixed(2)} €`);
 
 // ===== Pjesa 2: financimi, kushtet dhe ciklet =====
 
-// Llogaritja e këstit mujor (formulë e thjeshtë me interes fiks)
+// Kësti mujor: (çmimi - paradhënia) * (1 + norma/100) / muajt
 function llogaritKestin(cmimi, paradhenia, muajt, norma) {
-    if (cmimi <= 0 || muajt <= 0) {
-        return "Çmimi dhe numri i muajve duhet të jenë më të mëdhenj se 0.";
+    if (paradhenia >= cmimi) {
+        return "Paradhënia nuk mund të jetë më e madhe se çmimi.";
     }
-    if (paradhenia < 0 || paradhenia >= cmimi) {
-        return "Paradhënia duhet të jetë mes 0 dhe çmimit të makinës.";
-    }
-    const shumaEFinancuar = cmimi - paradhenia;
-    return (shumaEFinancuar * (1 + norma / 100)) / muajt;
+    return ((cmimi - paradhenia) * (1 + norma / 100)) / muajt;
 }
 
 const kesti = llogaritKestin(18500, 3000, 36, 5);
-console.info(`Kësti mujor për Golf 8 (36 muaj): ${kesti.toFixed(2)} €`);
+console.info(`Kësti mujor për Golf 8: ${kesti.toFixed(2)} €`);
 
-const kestiGabim = llogaritKestin(18500, 20000, 36, 5);
-if (typeof kestiGabim === "string") {
-    console.warn(`Financimi nuk u llogarit: ${kestiGabim}`);
-}
+// Kur të dhënat janë gabim, funksioni kthen mesazh
+console.warn(llogaritKestin(18500, 20000, 36, 5));
 
-// Emri shqip i karburantit me switch
+// switch: emri shqip i karburantit
 function emriKarburantit(lloji) {
     switch (lloji) {
         case "benzine":
             return "Benzinë";
         case "dizel":
             return "Dizel";
-        case "hibrid":
-            return "Hibrid";
         case "elektrik":
             return "Elektrike";
         default:
-            return "I panjohur";
+            return "Tjetër";
     }
 }
 
-// Gjendja e makinës me operatorin ternar
+// Ternar: makina është e re nëse ka nën 1000 km
 const gjendja = (makina) => (makina.kilometrat < 1000 ? "E re" : "E përdorur");
 
 // for...of: kalon nëpër çdo makinë
-console.log("Lista e makinave me karburantin dhe gjendjen:");
 for (const makina of makinat) {
-    console.log(`${makina.marka} ${makina.modeli} - ${emriKarburantit(makina.karburanti)} - ${gjendja(makina)}`);
+    console.log(`${makina.modeli}: ${emriKarburantit(makina.karburanti)}, ${gjendja(makina)}`);
 }
 
 // for...in: shfaq vetitë e makinës së parë
-console.log("Të dhënat e makinës së parë:");
 for (const vetia in makinat[0]) {
     console.log(`${vetia}: ${makinat[0][vetia]}`);
 }
 
-// for me continue: kalon makinat me dizel
-console.log("Makinat që nuk janë me dizel:");
+// for me continue: anashkalon makinat me dizel
 for (let i = 0; i < makinat.length; i++) {
     if (makinat[i].karburanti === "dizel") {
         continue;
     }
-    console.log(`${makinat[i].marka} ${makinat[i].modeli}`);
+    console.log(`Pa dizel: ${makinat[i].modeli}`);
 }
 
-// while me break: gjen makinën e parë mbi 25.000 €
-let indeksi = 0;
-while (indeksi < makinat.length) {
-    if (makinat[indeksi].cmimi > 25000) {
-        console.info(`Makina e parë mbi 25.000 €: ${makinat[indeksi].marka} ${makinat[indeksi].modeli}`);
+// while me break: ndalet te makina e parë mbi 25.000 €
+let i = 0;
+while (i < makinat.length) {
+    if (makinat[i].cmimi > 25000) {
+        console.info(`Makina e parë mbi 25.000 €: ${makinat[i].modeli}`);
         break;
     }
-    indeksi++;
+    i++;
 }

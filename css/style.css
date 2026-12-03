@@ -230,80 +230,22 @@ h2 {
     color: #555555;
 }
 
-/* ===== Rreth nesh ===== */
-.numrat {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin: 20px 0;
-}
-
-.numri {
-    flex: 1 1 150px;
-    background-color: #222831;
-    color: #ffffff;
-    border-radius: 12px;
-    padding: 16px;
-    text-align: center;
-}
-
-.numri .vlera {
-    font-size: 2rem;
-    font-weight: 600;
-    color: #f05454;
-}
-
-.vlerat,
-.hapat {
-    padding-left: 20px;
-}
-
 /* ===== Kontakti ===== */
 .te-dhenat {
     list-style-type: none;
     margin-bottom: 20px;
 }
 
-.orari {
-    max-width: 480px;
-}
-
-.orari td:first-child {
-    font-weight: 600;
-}
-
-/* ===== Financimi ===== */
-.termat dt,
-.pyetjet dt {
-    font-weight: 600;
-    margin-top: 10px;
-}
-
-.termat dd,
-.pyetjet dd {
-    color: #555555;
-}
-
 /* ===== Formularët ===== */
 .formulari {
     max-width: 640px;
-    margin-bottom: 24px;
-}
-
-.formulari fieldset {
     background-color: #ffffff;
     border: 1px solid #dddddd;
     border-radius: 12px;
     padding: 16px;
-    margin-bottom: 20px;
 }
 
-.formulari legend {
-    font-weight: 600;
-}
-
-.formulari label,
-.etiketa {
+.formulari label {
     display: block;
     font-weight: 600;
     margin-top: 12px;
@@ -326,39 +268,10 @@ h2 {
     border-color: #f05454;
 }
 
-.formulari ::placeholder {
-    color: #999999;
-}
-
-/* Fusha që nuk ndryshohet është gri */
-#norma {
-    background-color: #e9ecef;
-}
-
-/* Radio dhe checkbox në një rresht me tekstin */
-.zgjedhjet {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 12px;
-}
-
-.zgjedhjet input {
-    width: auto;
-}
-
-.zgjedhjet label {
-    font-weight: 400;
-    margin-top: 0;
-}
-
 .formulari button {
     border: none;
     font-size: 1rem;
-}
-
-.buton-dyte {
-    background-color: #30475e;
+    margin-top: 16px;
 }
 
 /* ===== Fundi i faqes ===== */
@@ -392,23 +305,5 @@ h2 {
 
     .tabela {
         font-size: 1rem;
-    }
-}
-
-/* ===== Laptop: 3 karta në rresht ===== */
-@media (min-width: 1024px) {
-    .hero {
-        padding: 96px 0;
-    }
-
-    .karta {
-        flex: 1 1 30%;
-    }
-}
-
-/* ===== Desktop i madh ===== */
-@media (min-width: 1280px) {
-    .permbajtja {
-        max-width: 1200px;
     }
 }

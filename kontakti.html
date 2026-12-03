@@ -25,7 +25,62 @@
 
     <main class="permbajtja">
         <h1>Na kontaktoni</h1>
-        <p>Formulari për rezervimin e test-drive do të shtohet së shpejti.</p>
+        <p>Rezervoni një test-drive falas. Plotësoni formularin dhe ne ju kontaktojmë brenda 24 orëve.</p>
+
+        <form class="formulari" action="faleminderit.html" method="GET">
+            <fieldset>
+                <legend>Të dhënat personale</legend>
+
+                <label for="emri">Emri dhe mbiemri</label>
+                <input type="text" id="emri" name="emri" placeholder="p.sh. Arben Krasniqi" required minlength="3" maxlength="50" autocomplete="name">
+
+                <label for="email">Email-i</label>
+                <input type="email" id="email" name="email" placeholder="p.sh. arben@shembull.com" required autocomplete="email">
+
+                <label for="telefoni">Telefoni</label>
+                <input type="tel" id="telefoni" name="telefoni" placeholder="p.sh. 044123456" pattern="04[3-9][0-9]{6}" title="Numri duhet të fillojë me 043-049 dhe të ketë 9 shifra" autocomplete="tel">
+            </fieldset>
+
+            <fieldset>
+                <legend>Test-drive</legend>
+
+                <label for="makina">Makina</label>
+                <select id="makina" name="makina" required>
+                    <option value="" selected disabled>Zgjidhni makinën</option>
+                    <option value="golf8">Volkswagen Golf 8</option>
+                    <option value="arona">SEAT Arona</option>
+                    <option value="yuanup">BYD Yuan Up</option>
+                    <option value="a4">Audi A4</option>
+                    <option value="cclass">Mercedes-Benz C-Class</option>
+                    <option value="clio">Renault Clio</option>
+                </select>
+
+                <label for="data">Data e preferuar</label>
+                <input type="date" id="data" name="data" min="2026-01-01" required>
+
+                <p class="etiketa">Si të ju kontaktojmë?</p>
+                <div class="zgjedhjet">
+                    <input type="radio" id="kontakt-telefon" name="kontakti" value="telefon" checked>
+                    <label for="kontakt-telefon">Me telefon</label>
+
+                    <input type="radio" id="kontakt-email" name="kontakti" value="email">
+                    <label for="kontakt-email">Me email</label>
+                </div>
+
+                <label for="mesazhi">Mesazhi (opsional)</label>
+                <textarea id="mesazhi" name="mesazhi" rows="4" maxlength="300" placeholder="Shkruani pyetjet tuaja (deri në 300 shkronja)"></textarea>
+
+                <div class="zgjedhjet">
+                    <input type="checkbox" id="pajtimi" name="pajtimi" required>
+                    <label for="pajtimi">Pajtohem që Auto Sallon të më kontaktojë për këtë rezervim.</label>
+                </div>
+            </fieldset>
+
+            <div class="butonat">
+                <button type="submit" class="buton">Rezervo test-drive</button>
+                <button type="reset" class="buton buton-dyte">Pastro formularin</button>
+            </div>
+        </form>
     </main>
 
     <footer class="fundi">

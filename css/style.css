@@ -230,6 +230,100 @@ h2 {
     color: #555555;
 }
 
+/* ===== Formularët ===== */
+.formulari {
+    max-width: 640px;
+    margin-bottom: 24px;
+}
+
+.formulari fieldset {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.formulari legend {
+    font-weight: 600;
+    color: #30475e;
+    padding: 0 8px;
+}
+
+.formulari label,
+.etiketa {
+    display: block;
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.formulari input,
+.formulari select,
+.formulari textarea {
+    width: 100%;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1rem;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
+
+/* Fusha aktive ka kornizë të kuqe */
+.formulari input:focus,
+.formulari select:focus,
+.formulari textarea:focus {
+    border-color: #f05454;
+    outline: 2px solid #ffd0d0;
+    background-color: #ffffff;
+}
+
+.formulari ::placeholder {
+    color: #999999;
+    font-style: italic;
+}
+
+/* Radio dhe checkbox në rresht me tekstin */
+.zgjedhjet {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.zgjedhjet input {
+    width: auto;
+}
+
+.zgjedhjet label {
+    display: inline;
+    font-weight: 400;
+    margin: 0 12px 0 0;
+}
+
+.butonat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.formulari button {
+    border: none;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.buton-dyte {
+    background-color: #30475e;
+}
+
+.buton-dyte:hover {
+    background-color: #222831;
+}
+
 /* ===== Fundi i faqes ===== */
 .fundi {
     background-color: #222831;

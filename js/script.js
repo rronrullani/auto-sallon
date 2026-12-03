@@ -2,52 +2,26 @@
 
 // Lista e makinave: një array me objekte
 const makinat = [
-    { marka: "Volkswagen", modeli: "Golf 8", viti: 2021, cmimi: 18500, karburanti: "benzine", kilometrat: 42000 },
-    { marka: "SEAT", modeli: "Arona", viti: 2020, cmimi: 15900, karburanti: "benzine", kilometrat: 64000 },
-    { marka: "BYD", modeli: "Yuan Up", viti: 2025, cmimi: 22900, karburanti: "elektrik", kilometrat: 0 },
-    { marka: "Mercedes-Benz", modeli: "C-Class", viti: 2022, cmimi: 29500, karburanti: "dizel", kilometrat: 76000 }
+    { marka: "Volkswagen", modeli: "Golf 8", viti: 2021, cmimi: 18500, kilometrat: 42000 },
+    { marka: "SEAT", modeli: "Arona", viti: 2020, cmimi: 15900, kilometrat: 64000 },
+    { marka: "BYD", modeli: "Yuan Up", viti: 2025, cmimi: 22900, kilometrat: 0 },
+    { marka: "Mercedes-Benz", modeli: "C-Class", viti: 2022, cmimi: 29500, kilometrat: 76000 }
 ];
 
 console.table(makinat);
 
-// Objekti i sallonit me një metodë që përdor this
-const salloni = {
-    emri: "Auto Sallon",
-    qyteti: "Prishtinë",
-    pershkrimi() {
-        return `${this.emri} nga ${this.qyteti}`;
-    }
-};
+// filter: makinat nën 20.000 €
+const teLira = makinat.filter((makina) => makina.cmimi < 20000);
+console.table(teLira);
 
-console.info(salloni.pershkrimi());
+// map: vetëm emrat e makinave
+const emrat = makinat.map((makina) => `${makina.marka} ${makina.modeli}`);
+console.log(emrat);
 
-// Filtrimi me arrow functions
-const nenCmimin = (cmimiMax) => makinat.filter((makina) => makina.cmimi < cmimiMax);
-const sipasKarburantit = (lloji) => makinat.filter((makina) => makina.karburanti === lloji);
-const meTeReja = (viti) => makinat.filter((makina) => makina.viti > viti);
-
-console.log("Makinat nën 20.000 €:");
-console.table(nenCmimin(20000));
-
-console.log("Makinat me benzinë:");
-console.table(sipasKarburantit("benzine"));
-
-console.log("Makinat pas vitit 2021:");
-console.table(meTeReja(2021));
-
-// Renditja sipas çmimit (slice bën kopje, lista origjinale nuk ndryshon)
-const sipasCmimit = makinat.slice().sort((a, b) => a.cmimi - b.cmimi);
-console.log("Nga më e lira te më e shtrenjta:");
-console.table(sipasCmimit);
-
-// Emrat e makinave me map dhe join
-const emrat = makinat.map((makina) => `${makina.marka.toUpperCase()} ${makina.modeli}`);
-console.log(`Makinat: ${emrat.join(", ")}`);
-
-// Totali dhe mesatarja e çmimeve me reduce
+// reduce: totali dhe mesatarja e çmimeve
 const totali = makinat.reduce((shuma, makina) => shuma + makina.cmimi, 0);
 const mesatarja = totali / makinat.length;
-console.log(`Totali: ${totali.toFixed(2)} €`);
+console.log(`Totali: ${totali} €`);
 console.log(`Mesatarja: ${mesatarja.toFixed(2)} €`);
 
 // ===== Pjesa 2: financimi dhe cikli =====

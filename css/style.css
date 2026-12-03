@@ -1,13 +1,13 @@
-/* ===== Stilet e Auto Sallon ===== */
 
-/* Reset */
+
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-/* Fonti dhe ngjyrat bazë */
+
 body {
     font-family: "Poppins", Arial, sans-serif;
     font-size: 1rem;
@@ -29,7 +29,7 @@ p {
     margin-bottom: 1em;
 }
 
-/* Kontejneri në qendër */
+
 .permbajtja {
     max-width: 1100px;
     margin: 0 auto;
@@ -41,7 +41,7 @@ main {
     padding-bottom: 32px;
 }
 
-/* ===== Navigimi (mobile-first: në kolonë) ===== */
+
 .koka {
     background-color: #222831;
 }
@@ -87,7 +87,7 @@ main {
     color: #ffffff;
 }
 
-/* ===== Hero (Ballina) ===== */
+
 .hero {
     background-image: linear-gradient(135deg, #222831, #30475e);
     color: #ffffff;
@@ -115,7 +115,7 @@ main {
     background-color: #d43f3f;
 }
 
-/* ===== Seksionet ===== */
+
 .seksion {
     margin-bottom: 40px;
 }
@@ -133,7 +133,6 @@ h2 {
     margin-bottom: 6px;
 }
 
-/* ===== Kartat e makinave ===== */
 .kartat {
     display: flex;
     flex-wrap: wrap;
@@ -179,6 +178,58 @@ h2 {
     font-weight: 600;
 }
 
+
+.karta:hover {
+    border-color: #f05454;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.karta h2 {
+    font-size: 1.125rem;
+    margin-bottom: 4px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 0.875rem;
+}
+
+.tabela caption {
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid #dddddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.tabela thead th {
+    background-color: #222831;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Rreshtat çift me sfond gri */
+.tabela tbody tr:nth-child(even) {
+    background-color: #f0f2f4;
+}
+
+.tabela tbody tr:hover {
+    background-color: #ffe3e3;
+}
+
+.tabela tfoot td {
+    font-style: italic;
+    color: #555555;
+}
+
 /* ===== Fundi i faqes ===== */
 .fundi {
     background-color: #222831;
@@ -192,7 +243,7 @@ h2 {
     font-size: 0.875rem;
 }
 
-/* ===== Tablet dhe më gjerë: navigimi në rresht ===== */
+
 @media (min-width: 768px) {
     .navigimi {
         flex-direction: row;
@@ -206,5 +257,9 @@ h2 {
 
     h1 {
         font-size: 2.25rem;
+    }
+
+    .tabela {
+        font-size: 1rem;
     }
 }

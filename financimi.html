@@ -25,27 +25,27 @@
 
     <main class="permbajtja">
         <h1>Financimi i makinës</h1>
-        <p>Blini makinën me këste mujore. Plotësoni formularin dhe ne ju dërgojmë ofertën e financimit.</p>
+        <p>Blini makinën me këste mujore.</p>
 
         <section class="seksion">
-            <h2>Si funksionon financimi?</h2>
+            <h2>Si funksionon?</h2>
             <ol class="hapat">
-                <li>Zgjidhni makinën dhe shkruani çmimin e saj.</li>
-                <li>Vendosni paradhënien që dëshironi të paguani.</li>
-                <li>Zgjidhni afatin e pagesës në muaj.</li>
-                <li>Dërgoni formularin dhe prisni ofertën tonë.</li>
+                <li>Shkruani çmimin e makinës.</li>
+                <li>Shkruani paradhënien.</li>
+                <li>Zgjidhni afatin në muaj.</li>
+                <li>Dërgoni formularin dhe prisni ofertën.</li>
             </ol>
         </section>
 
         <section class="seksion">
-            <h2>Termat kryesorë</h2>
+            <h2>Termat</h2>
             <dl class="termat">
                 <dt>Paradhënia</dt>
-                <dd>Shuma që paguani në fillim, para se të merrni makinën.</dd>
+                <dd>Shuma që paguani në fillim.</dd>
                 <dt>Afati</dt>
-                <dd>Numri i muajve brenda të cilëve e paguani pjesën e mbetur.</dd>
+                <dd>Numri i muajve për pagesë.</dd>
                 <dt>Norma e interesit</dt>
-                <dd>Përqindja që i shtohet shumës së financuar. Te ne është 5% në vit.</dd>
+                <dd>Përqindja që i shtohet shumës. Te ne është 5%.</dd>
             </dl>
         </section>
 
@@ -54,13 +54,13 @@
                 <legend>Llogaritja e financimit</legend>
 
                 <label for="cmimi">Çmimi i makinës (€)</label>
-                <input type="number" id="cmimi" name="cmimi" placeholder="p.sh. 18500" min="1000" max="100000" step="100" required>
+                <input type="number" id="cmimi" name="cmimi" placeholder="p.sh. 18500" min="1000" step="100" required>
 
                 <label for="paradhenia">Paradhënia (€)</label>
                 <input type="number" id="paradhenia" name="paradhenia" placeholder="p.sh. 3000" min="0" step="100" required>
 
-                <label for="afati">Afati i pagesës</label>
-                <select id="afati" name="afati" required>
+                <label for="afati">Afati</label>
+                <select id="afati" name="afati">
                     <option value="12">12 muaj</option>
                     <option value="24">24 muaj</option>
                     <option value="36" selected>36 muaj</option>
@@ -72,29 +72,19 @@
                 <input type="number" id="norma" name="norma" value="5" readonly>
             </fieldset>
 
-            <div class="butonat">
-                <button type="submit" class="buton">Kërko ofertë</button>
-                <button type="reset" class="buton buton-dyte">Pastro formularin</button>
-            </div>
+            <button type="submit" class="buton">Kërko ofertë</button>
+            <button type="reset" class="buton buton-dyte">Pastro</button>
         </form>
 
         <section class="seksion pyetjet">
             <h2>Pyetje të shpeshta</h2>
             <dl>
-                <dt>Kush mund të aplikojë për financim?</dt>
-                <dd>Çdo person mbi 18 vjeç me të ardhura të rregullta dhe letërnjoftim të vlefshëm.</dd>
-
-                <dt>Sa është paradhënia minimale?</dt>
-                <dd>Nuk ka paradhënie minimale, por sa më e madhe paradhënia, aq më i vogël kësti mujor.</dd>
-
-                <dt>A mund ta paguaj kredinë më herët?</dt>
-                <dd>Po. Pjesën e mbetur mund ta paguani në çdo kohë pa pagesë shtesë.</dd>
-
-                <dt>Sa zgjat aprovimi i kërkesës?</dt>
-                <dd>Zakonisht 1 deri në 3 ditë pune pasi të dorëzoni dokumentet.</dd>
-
-                <dt>Cilat dokumente më duhen?</dt>
-                <dd>Letërnjoftimi, vërtetimi i të ardhurave dhe një faturë e fundit e rrymës ose ujit.</dd>
+                <dt>Kush mund të aplikojë?</dt>
+                <dd>Çdo person mbi 18 vjeç me të ardhura të rregullta.</dd>
+                <dt>A mund ta paguaj më herët?</dt>
+                <dd>Po, në çdo kohë pa pagesë shtesë.</dd>
+                <dt>Sa zgjat aprovimi?</dt>
+                <dd>Zakonisht 1 deri në 3 ditë pune.</dd>
             </dl>
         </section>
     </main>

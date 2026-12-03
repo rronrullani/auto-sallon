@@ -1,5 +1,4 @@
-
-
+/* ===== Stilet e Auto Sallon ===== */
 
 * {
     box-sizing: border-box;
@@ -7,10 +6,8 @@
     padding: 0;
 }
 
-
 body {
-    font-family: "Poppins", Arial, sans-serif;
-    font-size: 1rem;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
     color: #222831;
     background-color: #f4f6f8;
@@ -22,13 +19,17 @@ img {
 
 h1 {
     font-size: 1.75rem;
-    margin-bottom: 0.5em;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
 }
 
 p {
-    margin-bottom: 1em;
+    margin-bottom: 12px;
 }
-
 
 .permbajtja {
     max-width: 1100px;
@@ -37,11 +38,10 @@ p {
 }
 
 main {
-    padding-top: 32px;
-    padding-bottom: 32px;
+    padding: 32px 0;
 }
 
-
+/* ===== Navigimi ===== */
 .koka {
     background-color: #222831;
 }
@@ -51,19 +51,14 @@ main {
     flex-direction: column;
     align-items: center;
     gap: 12px;
-    padding-top: 16px;
-    padding-bottom: 16px;
+    padding: 16px 0;
 }
 
 .logo {
     color: #ffffff;
     font-size: 1.5rem;
-    font-weight: 600;
+    font-weight: bold;
     text-decoration: none;
-}
-
-.logo::first-letter {
-    color: #f05454;
 }
 
 .menu {
@@ -75,30 +70,22 @@ main {
 }
 
 .nav-link {
-    color: #eeeeee;
+    color: #ffffff;
     text-decoration: none;
     padding: 4px 8px;
-    border-radius: 4px;
 }
 
 .nav-link:hover,
 .nav-link.aktiv {
     background-color: #f05454;
-    color: #ffffff;
 }
 
-
+/* ===== Hero ===== */
 .hero {
-    background-image: linear-gradient(135deg, #222831, #30475e);
+    background-color: #30475e;
     color: #ffffff;
     padding: 64px 0;
     text-align: center;
-}
-
-.hero p {
-    font-size: 1.125rem;
-    max-width: 600px;
-    margin: 0 auto 1.5em;
 }
 
 .buton {
@@ -106,7 +93,7 @@ main {
     background-color: #f05454;
     color: #ffffff;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: bold;
     padding: 12px 24px;
     border-radius: 6px;
 }
@@ -115,24 +102,16 @@ main {
     background-color: #d43f3f;
 }
 
-
+/* ===== Seksionet ===== */
 .seksion {
     margin-bottom: 40px;
-}
-
-h2 {
-    font-size: 1.5rem;
-    margin-bottom: 0.75em;
 }
 
 .perfitimet {
     padding-left: 20px;
 }
 
-.perfitimet li {
-    margin-bottom: 6px;
-}
-
+/* ===== Kartat e makinave ===== */
 .kartat {
     display: flex;
     flex-wrap: wrap;
@@ -145,62 +124,36 @@ h2 {
     border: 1px solid #dddddd;
     border-radius: 12px;
     padding: 16px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.karta:hover {
+    border-color: #f05454;
 }
 
 .karta img {
-    display: block;
-    width: 100%;
     border-radius: 8px;
-    margin-bottom: 12px;
-    background-color: #e3e6ea;
 }
 
+.karta h2,
 .karta h3 {
     font-size: 1.125rem;
-    margin-bottom: 4px;
 }
 
 .karta p {
     margin-bottom: 4px;
-    color: #555555;
 }
 
-.karta .cmimi {
+.cmimi {
     font-size: 1.25rem;
-    font-weight: 600;
+    font-weight: bold;
     color: #f05454;
-    margin-bottom: 12px;
 }
 
-.karta a {
-    color: #30475e;
-    font-weight: 600;
-}
-
-
-.karta:hover {
-    border-color: #f05454;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
-}
-
-.karta h2 {
-    font-size: 1.125rem;
-    margin-bottom: 4px;
-}
-
+/* ===== Tabela ===== */
 .tabela {
     width: 100%;
     border-collapse: collapse;
     background-color: #ffffff;
-    font-size: 0.875rem;
-}
-
-.tabela caption {
-    font-weight: 600;
-    font-size: 1.125rem;
-    margin-bottom: 8px;
-    text-align: left;
 }
 
 .tabela th,
@@ -210,24 +163,13 @@ h2 {
     text-align: left;
 }
 
-.tabela thead th {
+.tabela th {
     background-color: #222831;
     color: #ffffff;
-    text-align: center;
 }
 
-/* Rreshtat çift me sfond gri */
-.tabela tbody tr:nth-child(even) {
-    background-color: #f0f2f4;
-}
-
-.tabela tbody tr:hover {
+.tabela tr:hover {
     background-color: #ffe3e3;
-}
-
-.tabela tfoot td {
-    font-style: italic;
-    color: #555555;
 }
 
 /* ===== Kontakti ===== */
@@ -277,17 +219,16 @@ h2 {
 /* ===== Fundi i faqes ===== */
 .fundi {
     background-color: #222831;
-    color: #eeeeee;
+    color: #ffffff;
     text-align: center;
     padding: 16px 0;
 }
 
 .fundi p {
     margin-bottom: 0;
-    font-size: 0.875rem;
 }
 
-
+/* ===== Tablet dhe më gjerë ===== */
 @media (min-width: 768px) {
     .navigimi {
         flex-direction: row;
@@ -296,14 +237,5 @@ h2 {
 
     .menu {
         flex-direction: row;
-        gap: 16px;
-    }
-
-    h1 {
-        font-size: 2.25rem;
-    }
-
-    .tabela {
-        font-size: 1rem;
     }
 }

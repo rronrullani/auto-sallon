@@ -3,9 +3,9 @@ console.log("Auto Sallon u ngarkua.");
 
 // Lista e makinave (array me objekte)
 const makinat = [
-    { marka: "Volkswagen", modeli: "Golf 8", viti: 2021, cmimi: 18500, karburanti: "benzine", kilometrat: 42000, transmisioni: "manual" },
-    { marka: "BMW", modeli: "Seria 3", viti: 2019, cmimi: 24900, karburanti: "dizel", kilometrat: 98000, transmisioni: "automatik" },
-    { marka: "Toyota", modeli: "Corolla Hybrid", viti: 2022, cmimi: 21700, karburanti: "hibrid", kilometrat: 15000, transmisioni: "automatik" },
+    { marka: "Volkswagen", modeli: "Golf 8", viti: 2021, cmimi: 18500, karburanti: "benzine", kilometrat: 42000, transmisioni: "automatik" },
+    { marka: "SEAT", modeli: "Arona", viti: 2020, cmimi: 15900, karburanti: "benzine", kilometrat: 64000, transmisioni: "automatik" },
+    { marka: "BYD", modeli: "Yuan Up", viti: 2025, cmimi: 22900, karburanti: "elektrik", kilometrat: 0, transmisioni: "automatik" },
     { marka: "Audi", modeli: "A4", viti: 2018, cmimi: 19900, karburanti: "dizel", kilometrat: 135000, transmisioni: "automatik" },
     { marka: "Mercedes-Benz", modeli: "C-Class", viti: 2020, cmimi: 29500, karburanti: "dizel", kilometrat: 76000, transmisioni: "automatik" },
     { marka: "Renault", modeli: "Clio", viti: 2017, cmimi: 8900, karburanti: "benzine", kilometrat: 110000, transmisioni: "manual" }

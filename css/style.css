@@ -230,6 +230,32 @@ h2 {
     color: #555555;
 }
 
+/* ===== Financimi: hapat dhe termat ===== */
+.hapat {
+    padding-left: 24px;
+}
+
+.hapat li {
+    margin-bottom: 6px;
+}
+
+.termat dt {
+    font-weight: 600;
+    color: #30475e;
+    margin-top: 10px;
+}
+
+.termat dd {
+    margin-left: 20px;
+    color: #555555;
+}
+
+/* Fusha vetëm për lexim duket gri */
+.formulari #norma {
+    background-color: #e9ecef;
+    color: #555555;
+}
+
 /* ===== Formularët ===== */
 .formulari {
     max-width: 640px;

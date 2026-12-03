@@ -25,7 +25,58 @@
 
     <main class="permbajtja">
         <h1>Financimi i makinës</h1>
-        <p>Formulari i financimit do të shtohet së shpejti.</p>
+        <p>Blini makinën me këste mujore. Plotësoni formularin dhe ne ju dërgojmë ofertën e financimit.</p>
+
+        <section class="seksion">
+            <h2>Si funksionon financimi?</h2>
+            <ol class="hapat">
+                <li>Zgjidhni makinën dhe shkruani çmimin e saj.</li>
+                <li>Vendosni paradhënien që dëshironi të paguani.</li>
+                <li>Zgjidhni afatin e pagesës në muaj.</li>
+                <li>Dërgoni formularin dhe prisni ofertën tonë.</li>
+            </ol>
+        </section>
+
+        <section class="seksion">
+            <h2>Termat kryesorë</h2>
+            <dl class="termat">
+                <dt>Paradhënia</dt>
+                <dd>Shuma që paguani në fillim, para se të merrni makinën.</dd>
+                <dt>Afati</dt>
+                <dd>Numri i muajve brenda të cilëve e paguani pjesën e mbetur.</dd>
+                <dt>Norma e interesit</dt>
+                <dd>Përqindja që i shtohet shumës së financuar. Te ne është 5% në vit.</dd>
+            </dl>
+        </section>
+
+        <form class="formulari" action="faleminderit.html" method="GET">
+            <fieldset>
+                <legend>Llogaritja e financimit</legend>
+
+                <label for="cmimi">Çmimi i makinës (€)</label>
+                <input type="number" id="cmimi" name="cmimi" placeholder="p.sh. 18500" min="1000" max="100000" step="100" required>
+
+                <label for="paradhenia">Paradhënia (€)</label>
+                <input type="number" id="paradhenia" name="paradhenia" placeholder="p.sh. 3000" min="0" step="100" required>
+
+                <label for="afati">Afati i pagesës</label>
+                <select id="afati" name="afati" required>
+                    <option value="12">12 muaj</option>
+                    <option value="24">24 muaj</option>
+                    <option value="36" selected>36 muaj</option>
+                    <option value="48">48 muaj</option>
+                    <option value="60">60 muaj</option>
+                </select>
+
+                <label for="norma">Norma e interesit (%)</label>
+                <input type="number" id="norma" name="norma" value="5" readonly>
+            </fieldset>
+
+            <div class="butonat">
+                <button type="submit" class="buton">Kërko ofertë</button>
+                <button type="reset" class="buton buton-dyte">Pastro formularin</button>
+            </div>
+        </form>
     </main>
 
     <footer class="fundi">

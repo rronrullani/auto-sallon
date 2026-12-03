@@ -271,6 +271,24 @@ h2 {
     margin-bottom: 6px;
 }
 
+/* ===== Kontakti: të dhënat dhe orari ===== */
+.te-dhenat {
+    list-style-type: none;
+    margin-bottom: 20px;
+}
+
+.te-dhenat li {
+    margin-bottom: 4px;
+}
+
+.orari {
+    max-width: 480px;
+}
+
+.orari tbody td:first-child {
+    font-weight: 600;
+}
+
 /* ===== Financimi: hapat dhe termat ===== */
 .hapat {
     padding-left: 24px;

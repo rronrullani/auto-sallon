@@ -231,30 +231,20 @@ h2 {
 }
 
 /* ===== Rreth nesh ===== */
-.rreth-nesh h3 {
-    font-size: 1.25rem;
-    margin-top: 24px;
-    margin-bottom: 8px;
-}
-
 .numrat {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
-    margin-top: 20px;
+    margin: 20px 0;
 }
 
 .numri {
     flex: 1 1 150px;
     background-color: #222831;
-    color: #eeeeee;
+    color: #ffffff;
     border-radius: 12px;
     padding: 16px;
     text-align: center;
-}
-
-.numri p {
-    margin-bottom: 0;
 }
 
 .numri .vlera {
@@ -263,71 +253,34 @@ h2 {
     color: #f05454;
 }
 
-.vlerat {
+.vlerat,
+.hapat {
     padding-left: 20px;
 }
 
-.vlerat li {
-    margin-bottom: 6px;
-}
-
-/* ===== Kontakti: të dhënat dhe orari ===== */
+/* ===== Kontakti ===== */
 .te-dhenat {
     list-style-type: none;
     margin-bottom: 20px;
-}
-
-.te-dhenat li {
-    margin-bottom: 4px;
 }
 
 .orari {
     max-width: 480px;
 }
 
-.orari tbody td:first-child {
+.orari td:first-child {
     font-weight: 600;
 }
 
-/* ===== Financimi: hapat dhe termat ===== */
-.hapat {
-    padding-left: 24px;
-}
-
-.hapat li {
-    margin-bottom: 6px;
-}
-
-.termat dt {
+/* ===== Financimi ===== */
+.termat dt,
+.pyetjet dt {
     font-weight: 600;
-    color: #30475e;
     margin-top: 10px;
 }
 
-.termat dd {
-    margin-left: 20px;
-    color: #555555;
-}
-
-/* Fusha vetëm për lexim duket gri */
-.formulari #norma {
-    background-color: #e9ecef;
-    color: #555555;
-}
-
-/* Pyetjet e shpeshta si kuti të bardha */
-.pyetjet dt {
-    font-weight: 600;
-    background-color: #ffffff;
-    border-left: 4px solid #f05454;
-    padding: 10px 12px;
-    margin-top: 12px;
-}
-
+.termat dd,
 .pyetjet dd {
-    background-color: #ffffff;
-    border-left: 4px solid #dddddd;
-    padding: 0 12px 10px 12px;
     color: #555555;
 }
 
@@ -347,8 +300,6 @@ h2 {
 
 .formulari legend {
     font-weight: 600;
-    color: #30475e;
-    padding: 0 8px;
 }
 
 .formulari label,
@@ -356,39 +307,37 @@ h2 {
     display: block;
     font-weight: 600;
     margin-top: 12px;
-    margin-bottom: 4px;
 }
 
 .formulari input,
 .formulari select,
 .formulari textarea {
     width: 100%;
-    font-family: "Poppins", Arial, sans-serif;
     font-size: 1rem;
     padding: 10px;
     border: 1px solid #bbbbbb;
     border-radius: 6px;
-    background-color: #fafafa;
 }
 
-/* Fusha aktive ka kornizë të kuqe */
+/* Fusha ku shkruan ka kornizë të kuqe */
 .formulari input:focus,
 .formulari select:focus,
 .formulari textarea:focus {
     border-color: #f05454;
-    outline: 2px solid #ffd0d0;
-    background-color: #ffffff;
 }
 
 .formulari ::placeholder {
     color: #999999;
-    font-style: italic;
 }
 
-/* Radio dhe checkbox në rresht me tekstin */
+/* Fusha që nuk ndryshohet është gri */
+#norma {
+    background-color: #e9ecef;
+}
+
+/* Radio dhe checkbox në një rresht me tekstin */
 .zgjedhjet {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     gap: 8px;
     margin-top: 12px;
@@ -399,30 +348,17 @@ h2 {
 }
 
 .zgjedhjet label {
-    display: inline;
     font-weight: 400;
-    margin: 0 12px 0 0;
-}
-
-.butonat {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+    margin-top: 0;
 }
 
 .formulari button {
     border: none;
-    font-family: "Poppins", Arial, sans-serif;
     font-size: 1rem;
-    cursor: pointer;
 }
 
 .buton-dyte {
     background-color: #30475e;
-}
-
-.buton-dyte:hover {
-    background-color: #222831;
 }
 
 /* ===== Fundi i faqes ===== */
@@ -459,59 +395,20 @@ h2 {
     }
 }
 
-/* ===== Laptop (1024px e lart): 3 karta në rresht ===== */
+/* ===== Laptop: 3 karta në rresht ===== */
 @media (min-width: 1024px) {
-    main {
-        padding-top: 48px;
-        padding-bottom: 48px;
-    }
-
     .hero {
         padding: 96px 0;
-    }
-
-    .hero h1 {
-        font-size: 3rem;
     }
 
     .karta {
         flex: 1 1 30%;
     }
-
-    .menu {
-        gap: 24px;
-    }
-
-    /* Formulari dhe butonat më të gjerë */
-    .formulari {
-        max-width: 720px;
-    }
-
-    .formulari fieldset {
-        padding: 24px;
-    }
 }
 
-/* ===== Desktop i madh (1280px e lart) ===== */
+/* ===== Desktop i madh ===== */
 @media (min-width: 1280px) {
-    body {
-        font-size: 1.0625rem;
-    }
-
     .permbajtja {
         max-width: 1200px;
-    }
-
-    .kartat {
-        gap: 28px;
-    }
-
-    .karta {
-        padding: 20px;
-    }
-
-    .tabela th,
-    .tabela td {
-        padding: 12px 16px;
     }
 }

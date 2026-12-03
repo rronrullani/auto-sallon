@@ -50,7 +50,7 @@ const mesatarja = totali / makinat.length;
 console.log(`Totali: ${totali.toFixed(2)} €`);
 console.log(`Mesatarja: ${mesatarja.toFixed(2)} €`);
 
-// ===== Pjesa 2: financimi, kushtet dhe ciklet =====
+// ===== Pjesa 2: financimi dhe cikli =====
 
 // Kësti mujor: (çmimi - paradhënia) * (1 + norma/100) / muajt
 function llogaritKestin(cmimi, paradhenia, muajt, norma) {
@@ -61,52 +61,11 @@ function llogaritKestin(cmimi, paradhenia, muajt, norma) {
 }
 
 const kesti = llogaritKestin(18500, 3000, 36, 5);
-console.info(`Kësti mujor për Golf 8: ${kesti.toFixed(2)} €`);
-
-// Kur të dhënat janë gabim, funksioni kthen mesazh
+console.log(`Kësti mujor për Golf 8: ${kesti.toFixed(2)} €`);
 console.warn(llogaritKestin(18500, 20000, 36, 5));
 
-// switch: emri shqip i karburantit
-function emriKarburantit(lloji) {
-    switch (lloji) {
-        case "benzine":
-            return "Benzinë";
-        case "dizel":
-            return "Dizel";
-        case "elektrik":
-            return "Elektrike";
-        default:
-            return "Tjetër";
-    }
-}
-
-// Ternar: makina është e re nëse ka nën 1000 km
-const gjendja = (makina) => (makina.kilometrat < 1000 ? "E re" : "E përdorur");
-
-// for...of: kalon nëpër çdo makinë
+// for...of me ternar: e re nëse ka nën 1000 km
 for (const makina of makinat) {
-    console.log(`${makina.modeli}: ${emriKarburantit(makina.karburanti)}, ${gjendja(makina)}`);
-}
-
-// for...in: shfaq vetitë e makinës së parë
-for (const vetia in makinat[0]) {
-    console.log(`${vetia}: ${makinat[0][vetia]}`);
-}
-
-// for me continue: anashkalon makinat me dizel
-for (let i = 0; i < makinat.length; i++) {
-    if (makinat[i].karburanti === "dizel") {
-        continue;
-    }
-    console.log(`Pa dizel: ${makinat[i].modeli}`);
-}
-
-// while me break: ndalet te makina e parë mbi 25.000 €
-let i = 0;
-while (i < makinat.length) {
-    if (makinat[i].cmimi > 25000) {
-        console.info(`Makina e parë mbi 25.000 €: ${makinat[i].modeli}`);
-        break;
-    }
-    i++;
+    const gjendja = makina.kilometrat < 1000 ? "E re" : "E përdorur";
+    console.log(`${makina.modeli}: ${gjendja}`);
 }

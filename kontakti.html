@@ -25,94 +25,33 @@
 
     <main class="permbajtja">
         <h1>Na kontaktoni</h1>
-        <p>Rezervoni një test-drive falas dhe ne ju kontaktojmë brenda 24 orëve.</p>
 
-        <section class="seksion">
-            <h2>Ku na gjeni</h2>
-            <ul class="te-dhenat">
-                <li><strong>Adresa:</strong> Rruga e Prizrenit, nr. 25, Prishtinë</li>
-                <li><strong>Telefoni:</strong> 044 123 456</li>
-                <li><strong>Email-i:</strong> info@autosallon.com</li>
-            </ul>
-
-            <table class="tabela orari">
-                <caption>Orari i punës</caption>
-                <thead>
-                    <tr>
-                        <th>Dita</th>
-                        <th>Hapet</th>
-                        <th>Mbyllet</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>E hënë - E premte</td>
-                        <td>08:00</td>
-                        <td>18:00</td>
-                    </tr>
-                    <tr>
-                        <td>E shtunë</td>
-                        <td>09:00</td>
-                        <td>15:00</td>
-                    </tr>
-                    <tr>
-                        <td>E diel</td>
-                        <td colspan="2">Mbyllur</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+        <ul class="te-dhenat">
+            <li><strong>Adresa:</strong> Rruga e Prizrenit, nr. 25, Prishtinë</li>
+            <li><strong>Telefoni:</strong> 044 123 456</li>
+            <li><strong>Email-i:</strong> info@autosallon.com</li>
+        </ul>
 
         <h2>Rezervoni test-drive</h2>
         <form class="formulari" action="faleminderit.html" method="GET">
-            <fieldset>
-                <legend>Të dhënat personale</legend>
+            <label for="emri">Emri dhe mbiemri</label>
+            <input type="text" id="emri" name="emri" placeholder="p.sh. Arben Krasniqi" required>
 
-                <label for="emri">Emri dhe mbiemri</label>
-                <input type="text" id="emri" name="emri" placeholder="p.sh. Arben Krasniqi" required minlength="3">
+            <label for="email">Email-i</label>
+            <input type="email" id="email" name="email" placeholder="p.sh. arben@gmail.com" required>
 
-                <label for="email">Email-i</label>
-                <input type="email" id="email" name="email" placeholder="p.sh. arben@gmail.com" required>
+            <label for="makina">Makina</label>
+            <select id="makina" name="makina">
+                <option value="golf">Volkswagen Golf 8</option>
+                <option value="arona">SEAT Arona</option>
+                <option value="byd">BYD Yuan Up</option>
+                <option value="mercedes">Mercedes-Benz C-Class</option>
+            </select>
 
-                <label for="telefoni">Telefoni</label>
-                <input type="tel" id="telefoni" name="telefoni" placeholder="p.sh. 044123456" pattern="[0-9]{9}">
-            </fieldset>
+            <label for="mesazhi">Mesazhi</label>
+            <textarea id="mesazhi" name="mesazhi" rows="4" placeholder="Shkruani pyetjet tuaja"></textarea>
 
-            <fieldset>
-                <legend>Test-drive</legend>
-
-                <label for="makina">Makina</label>
-                <select id="makina" name="makina" required>
-                    <option value="">Zgjidhni makinën</option>
-                    <option value="golf">Volkswagen Golf 8</option>
-                    <option value="arona">SEAT Arona</option>
-                    <option value="byd">BYD Yuan Up</option>
-                    <option value="mercedes">Mercedes-Benz C-Class</option>
-                </select>
-
-                <label for="data">Data e preferuar</label>
-                <input type="date" id="data" name="data" required>
-
-                <p class="etiketa">Si të ju kontaktojmë?</p>
-                <div class="zgjedhjet">
-                    <input type="radio" id="me-telefon" name="kontakti" value="telefon" checked>
-                    <label for="me-telefon">Me telefon</label>
-
-                    <input type="radio" id="me-email" name="kontakti" value="email">
-                    <label for="me-email">Me email</label>
-                </div>
-
-                <label for="mesazhi">Mesazhi</label>
-                <textarea id="mesazhi" name="mesazhi" rows="4" maxlength="300" placeholder="Shkruani pyetjet tuaja"></textarea>
-
-                <div class="zgjedhjet">
-                    <input type="checkbox" id="pajtimi" name="pajtimi" required>
-                    <label for="pajtimi">Pajtohem që të më kontaktoni.</label>
-                </div>
-            </fieldset>
-
-            <button type="submit" class="buton">Rezervo</button>
-            <button type="reset" class="buton buton-dyte">Pastro</button>
+            <button type="submit" class="buton">Dërgo</button>
         </form>
     </main>
 
